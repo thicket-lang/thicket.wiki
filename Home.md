@@ -1,1 +1,1 @@
-Welcome to the movicojs wiki!
+Welcome to the movico wiki!
