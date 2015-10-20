@@ -1,1 +1,1 @@
-Welcome to the movico wiki!
+Welcome to the thicket wiki!
